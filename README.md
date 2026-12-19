@@ -1,3 +1,6 @@
 intial group
 This is my first GitHub project.
-ABRHAAMghfjfkfkf
+abrhaam fikire 
+barnii nug
+dagim
+
