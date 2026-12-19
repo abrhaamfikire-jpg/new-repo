@@ -1,6 +1,8 @@
 intial group
-This is my first GitHub project.
+This is our first GitHub project.
 abrhaam fikire 
-barnii nug
+Bernabas Nigusie
 dagim
+Bereket boru
+Nebiyu
 
